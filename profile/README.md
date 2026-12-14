@@ -1,13 +1,25 @@
-[![Clere Labs — Foundational software to accelerate scientific research.](https://raw.githubusercontent.com/clere-labs/.github/main/profile/assets/clere-banner.png)](https://clere.org)
+# Foundational software to accelerate scientific research
+
+**Clere is an independent lab for computational sciences and machine learning.**
+
+![Ice crystals branching across a black background](https://raw.githubusercontent.com/clere-labs/.github/main/profile/assets/clere-crystals.png)
+
+[Website](https://clere.org) · [Products](https://clere.org/#/products) · [Research](https://clere.org/#/research) · [Contact](mailto:contact@clere.org)
 
 ## Our purpose
 
-Clere is an independent computational sciences and machine learning lab. We build first-principles algorithms and open scientific software to make computational research more accessible and advance scientific discovery.
+We want more researchers to be able to use computation as part of their work. We develop first-principles algorithms and turn them into efficient, open scientific software that researchers can use to model complex systems, test hypotheses, and build on one another’s work.
 
 ## What we build
 
-- **Physical, chemical, and life sciences** — Software and models for scientific simulation, analysis, and design.
-- **Language models** — Compact models for understanding, verifying, and organizing information.
-- **Computer vision models** — Models for interpreting images and video, with a focus on spatial understanding.
+### Physical, chemical, and life sciences
 
-[Website](https://clere.org) · [Products](https://clere.org/#/products) · [Research](https://clere.org/#/research) · [Contact](mailto:contact@clere.org)
+We build simulation software and models for studying molecules, materials, and chemical systems. These tools help researchers compare molecular structures, estimate physical properties, and explore how systems behave under different conditions.
+
+### Language models
+
+We develop compact models for focused language tasks, including classifying text, checking claims against source material, and organizing information for later use.
+
+### Computer vision models
+
+We develop models that estimate depth, reconstruct three-dimensional scenes, and identify objects and motion in images and video.
